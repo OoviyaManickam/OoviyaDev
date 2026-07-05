@@ -27,3 +27,28 @@ body {
   0%, 100% { transform: translateY(0px); }
   50%       { transform: translateY(-6px); }
 }
+
+@media (max-width: 639px) {
+  #hero h1 {
+    font-size: clamp(48px, 18vw, 72px) !important;
+  }
+  #projects > div:last-child {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  #stats {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+  #about {
+    grid-template-columns: 1fr !important;
+    gap: 48px !important;
+  }
+}
+
+@media (min-width: 640px) and (max-width: 1023px) {
+  #projects > div:last-child {
+    grid-template-columns: repeat(3, 1fr) !important;
+  }
+  #stats {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
