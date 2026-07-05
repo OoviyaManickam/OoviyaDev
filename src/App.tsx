@@ -4,6 +4,7 @@ import StickyNav from './components/StickyNav'
 import Projects from './components/Projects'
 import StatsStrip from './components/StatsStrip'
 import About from './components/About'
+import Outro from './components/Outro'
 
 export default function App() {
   return (
@@ -13,6 +14,7 @@ export default function App() {
       <Projects />
       <StatsStrip />
       <About />
+      <Outro />
     </main>
   )
 }
