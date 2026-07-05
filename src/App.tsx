@@ -1,9 +1,10 @@
 import './index.css'
+import Hero from './components/Hero'
 
 export default function App() {
   return (
     <main>
-      <p style={{ color: '#fff', padding: 32 }}>scaffold ok</p>
+      <Hero />
     </main>
   )
 }
